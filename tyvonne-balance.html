@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agent Balance Notice — Tyvonne</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    color: #1a1a1a;
+  }
+  .card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 640px;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    overflow: hidden;
+  }
+  .header {
+    background: linear-gradient(120deg, #11998e, #38ef7d);
+    color: #fff;
+    padding: 28px 32px;
+  }
+  .header .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .header h1 { font-size: 26px; font-weight: 700; }
+  .header p { opacity: 0.9; margin-top: 4px; font-size: 14px; }
+  .body { padding: 32px; }
+  .highlight {
+    background: #fff8e1;
+    border-left: 5px solid #f9a825;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .highlight strong { color: #b26a00; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+    margin-bottom: 26px;
+  }
+  .stat {
+    background: #f4f7f6;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+  }
+  .stat .label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #607d8b;
+    margin-bottom: 6px;
+  }
+  .stat .value {
+    font-size: 22px;
+    font-weight: 700;
+    color: #11998e;
+  }
+  .stat .unit { font-size: 12px; color: #90a4ae; }
+  .clients {
+    background: #eef4ff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 26px;
+  }
+  .clients h3 { font-size: 15px; margin-bottom: 12px; color: #1a237e; }
+  .progress {
+    background: #d6e0f5;
+    border-radius: 999px;
+    height: 14px;
+    overflow: hidden;
+    margin-bottom: 8px;
+  }
+  .progress span {
+    display: block;
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #3f51b5, #5c6bc0);
+  }
+  .clients p { font-size: 13px; color: #37474f; }
+  .warning {
+    background: #ffebee;
+    border: 1px solid #ef9a9a;
+    color: #c62828;
+    border-radius: 10px;
+    padding: 16px 20px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .footer {
+    background: #263238;
+    color: #b0bec5;
+    padding: 16px 32px;
+    font-size: 12px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <span class="badge">Agent Account</span>
+      <h1>Withdrawal Notice — Tyvonne</h1>
+      <p>Monthly balance &amp; client requirement summary</p>
+    </div>
+
+    <div class="body">
+      <div class="highlight">
+        You have <strong>57,000 Kenya shillings</strong> that you have not
+        withdrawn from last month. You need to work on your clients for you to
+        withdraw your amount, or it will be sent to the
+        <strong>Unclaimed Financials Authority</strong>.
+      </div>
+
+      <div class="grid">
+        <div class="stat">
+          <div class="label">Last Month (Unwithdrawn)</div>
+          <div class="value">57,000</div>
+          <div class="unit">Kenya shillings</div>
+        </div>
+        <div class="stat">
+          <div class="label">This Month Balance</div>
+          <div class="value">35,000</div>
+          <div class="unit">Kenya shillings</div>
+        </div>
+        <div class="stat">
+          <div class="label">Of Which Commission</div>
+          <div class="value">5,000</div>
+          <div class="unit">Kenya shillings</div>
+        </div>
+      </div>
+
+      <div class="clients">
+        <h3>Client Requirement</h3>
+        <div class="progress"><span style="width:0%"></span></div>
+        <p>
+          If you don't have <strong>50 clients</strong>, you will have to add up
+          to <strong>70 clients</strong> for you to withdraw.
+        </p>
+      </div>
+
+      <div class="clients">
+        <h3>Name Change Notice</h3>
+        <p>
+          If you do not change your name before the <strong>11th</strong>, you
+          will now have to change it &mdash; you have <strong>70 clients</strong>
+          for you to change your name.
+        </p>
+      </div>
+
+      <div class="warning">
+        ⚠️ Action required: Work on your clients before the deadline. Any amount
+        left unwithdrawn will be forwarded to the Unclaimed Financials Authority.
+      </div>
+    </div>
+
+    <div class="footer">
+      Agent: Tyvonne &nbsp;•&nbsp; Statement generated 09 July 2026
+    </div>
+  </div>
+</body>
+</html>
